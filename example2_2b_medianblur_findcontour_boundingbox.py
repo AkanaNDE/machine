@@ -1,7 +1,5 @@
 import cv2
 
-#Download 'ExampleBGSubtraction.avi' from https://drive.google.com/file/d/1OD_A0wqN2Om2SusCztybu-_hMSUQuRt7/view?usp=sharing
-
 cap = cv2.VideoCapture('ExampleBGSubtraction.avi')
 
 haveFrame,bg = cap.read()
